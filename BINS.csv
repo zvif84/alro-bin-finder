@@ -1760,11 +1760,11 @@ MULTITURN,P13232,STOPS,1/2 PUSH x 1/2 COMP STRAIGHT STOP MULTI-TURN,400,800,0,C0
 ,P13235,CON,"18"" SS Corrugated Water Heater Connector (3/4"" FIP x 3/4"" Sweat)",50,150,75,C06-20C,A06-18DR,,75
 ,P13237,CUTLG,3x21-1/8 Blk Steel Cut Length,1,1,0,CUTLG,,,0
 ,P13239,CON,"24"" SS Corrugated Water Heater Connector (3/4"" FIP x 3/4"" Sweat)",50,150,75,C06-20C,A06-20DR,,75
-,P13240,VALVE,3/4 Threaded Hot & Cold Tankless Water Heater Iso. Valve w/Presure Relief - Lead Free,120,224,257,C08-06A,A05-01DL,A05-01DM,2187
+,P13240,VALVE,3/4 Threaded Hot & Cold Tankless Water Heater Iso. Valve w/Presure Relief - Lead Free,120,224,257,C08-06A,A05-01DL,A05-01DM,2891
 ,P13241,VALVE,1 Threaded Hot & Cold Tankless Water Heater Iso. Valve w/Presure Relief - Lead Free,120,320,0,C08-06D,,,0
-,P13242,VALVE,3/4 Sweat Hot & Cold Tankless Water Heater Iso. Valve w/Presure Relief - Lead Free,64,192,96,C08-03C,A05-03AL,,180
+,P13242,VALVE,3/4 Sweat Hot & Cold Tankless Water Heater Iso. Valve w/Presure Relief - Lead Free,64,192,96,C08-03C,A05-03AL,,244
 ,P13243,VALVE,1 Sweat Hot & Cold Tankless Water Heater Iso. Valve w/Presure Relief - Lead Free,120,320,0,C08-02D,,,0
-,P13244,VALVE,3/4 PEX Hot & Cold Tankless Water Heater Iso. Valve w/Presure Relief - Lead Free,64,192,115,C08-03C,A05-04BR,,109
+,P13244,VALVE,3/4 PEX Hot & Cold Tankless Water Heater Iso. Valve w/Presure Relief - Lead Free,64,192,115,C08-03C,A05-04BR,,429
 ,P13245,VALVE,1 PEX Hot & Cold Tankless Water Heater Iso. Valve w/Presure Relief - Lead Free,120,320,0,C08-02D,,,0
 ,P13246,VALVE,3/4 Press Hot & Cold Tankless Water Heater Iso. Valve w/Presure Relief - Lead Free,64,192,140,C08-04C,A05-04AL,,83
 ,P13247,VALVE,1 Press Hot & Cold Tankless Water Heater Iso. Valve w/Presure Relief - Lead Free,120,320,0,C08-02D,,,0
@@ -3799,7 +3799,7 @@ MALE ADAPTER,P17375,CSP,4 ArmorPress x Male ADPT - Gas (HNBR),8,32,7,C06-26G,D06
 800LB11411,P1744,NIPST,1-1/4x11 Blk Std Steel Nipple,160,440,375,C02-24B,A04-05BL,,399
 800LB11412,P1745,NIPST,1-1/4x12 Blk Std Steel Nipple,330,990,532,C02-24B,A04-21BL,,600
 800XB11418,P1746,CUTLG,1-1/4x18 Blk Steel Cut Length,183,378,0,C04-34A,,,0
-800XB11424,P1747,CUTLG,1-1/4x24 Blk Steel Cut Length,165,336,-7,C04-34A,,,0
+800XB11424,P1747,CUTLG,1-1/4x24 Blk Steel Cut Length,165,336,3,C04-34A,,,0
 800XB11430,P1748,CUTLG,1-1/4x30 Blk Steel Cut Length,48,99,-3,CUTLG,,,0
 800XB11436,P1749,CUTLG,1-1/4x36 Blk Steel Cut Length,69,135,-3,CUTLG,,,0
 800XB11448,P1750,CUTLG,1-1/4x48 Blk Steel Cut Length,24,54,31,CUTLG,,,0
