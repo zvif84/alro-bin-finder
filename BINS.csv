@@ -1760,7 +1760,7 @@ MULTITURN,P13232,STOPS,1/2 PUSH x 1/2 COMP STRAIGHT STOP MULTI-TURN,400,800,0,C0
 ,P13235,CON,"18"" SS Corrugated Water Heater Connector (3/4"" FIP x 3/4"" Sweat)",50,150,75,C06-20C,A06-18DR,,75
 ,P13237,CUTLG,3x21-1/8 Blk Steel Cut Length,1,1,0,CUTLG,,,0
 ,P13239,CON,"24"" SS Corrugated Water Heater Connector (3/4"" FIP x 3/4"" Sweat)",50,150,75,C06-20C,A06-20DR,,75
-,P13240,VALVE,3/4 Threaded Hot & Cold Tankless Water Heater Iso. Valve w/Presure Relief - Lead Free,120,224,147,C08-06A,A05-01DL,A05-01DM,2299
+,P13240,VALVE,3/4 Threaded Hot & Cold Tankless Water Heater Iso. Valve w/Presure Relief - Lead Free,120,224,259,C08-06A,A05-01DL,A05-01DM,2187
 ,P13241,VALVE,1 Threaded Hot & Cold Tankless Water Heater Iso. Valve w/Presure Relief - Lead Free,120,320,0,C08-06D,,,0
 ,P13242,VALVE,3/4 Sweat Hot & Cold Tankless Water Heater Iso. Valve w/Presure Relief - Lead Free,64,192,96,C08-03C,A05-03AL,,180
 ,P13243,VALVE,1 Sweat Hot & Cold Tankless Water Heater Iso. Valve w/Presure Relief - Lead Free,120,320,0,C08-02D,,,0
@@ -7102,7 +7102,7 @@ G640120,P7366,MALLC,6x4 Gal Hex Bushing,16,44,12,C04-29C,,,0
 ,P7451,VALVE,3 Brass Ball Valve CxC,24,72,25,C08-03B,A05-03CR,,-1
 ,P7452,VALVE,4 Brass Ball Valve CxC,8,24,0,C08-03B,A05-04DR,,0
 ,P7453,VALVE,3/8 Gas Ball Valve IPS,300,800,60,C08-06D,,,64
-,P7454,VALVE,1 Gas Ball Valve IPS,240,720,1706,C08-03B,A05-03BM,,600
+,P7454,VALVE,1 Gas Ball Valve IPS,240,720,1626,C08-03B,A05-03BM,,600
 ,P7455,NIPST,1x4 RIGHT/LEFT BLK STL NIP,400,1100,24,C02-10C,A04-07DL,,0
 801B2,P7456,NIPST,2x4 R/L BLK STL NIPPLE,160,440,75,C02-11C,A04-07DL,,0
 0126L2,P7459,MALLC,2 BLK LEFT & RIGHT MI COUPLING,64,176,-6,C04-37B,A02-04AR,,0
