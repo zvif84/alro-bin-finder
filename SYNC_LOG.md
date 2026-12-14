@@ -4,6 +4,7 @@ Every successful email-in update, newest first. Lag = report sent to app rebuilt
 
 | Processed (ET) | Report sent (ET) | Lag | File | From |
 |---|---|---|---|---|
+| 2026-12-14 08:06 AM | 2026-12-14 08:05 AM | 1 min | ALRO_BIN_FINDER_20261214_130505_08584043534470323071950673241CU26.csv | zvi@alroproducts.com |
 | 2026-12-11 06:07 PM | 2026-12-11 06:06 PM | 1 min | ALRO_BIN_FINDER_20261211_230609_08584045765318944320353075793CU09.csv | zvi@alroproducts.com |
 | 2026-12-11 05:37 PM | 2026-12-11 05:36 PM | 1 min | ALRO_BIN_FINDER_20261211_223610_08584045783289345354272365811CU20.csv | zvi@alroproducts.com |
 | 2026-12-11 05:06 PM | 2026-12-11 05:05 PM | 0 min | ALRO_BIN_FINDER_20261211_220550_08584045801488497926364836434CU31.csv | zvi@alroproducts.com |
